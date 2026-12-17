@@ -118,3 +118,7 @@ SGCC Electricity Theft Detection: https://github.com/henryRDlab/ElectricityTheft
 ## Future work
 Deploy the XGBoost + CNN ensemble (ONNX), train with synthetic attacks and self-comparison rules, MLflow model registry with
 scheduled retraining, drift alerts, production-grade user management.
+
+## Team
+- Sakshi Shah – [@sshah711](https://github.com/sshah711)
+- Dhruvi Patel – [@Dhruviptl26](https://github.com/Dhruviptl26)
